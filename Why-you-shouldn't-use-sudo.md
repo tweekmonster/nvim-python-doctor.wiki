@@ -1,5 +1,3 @@
-# Why you shouldn't use sudo
-
 Unless you know what you're doing, the system installed Python interpreters
 should remain pristine and only contain packages that were installed via the
 OS's package manager (read: *not pip*).  `sudo` in front of `pip install`
