@@ -1,5 +1,3 @@
-# How to setup Python for Neovim
-
 The goal of this wiki is to help you understand Python's use in Neovim as well
 as guide you through a few common setup scenarios.
 
@@ -8,19 +6,21 @@ as guide you through a few common setup scenarios.
 
 General information
 
-- [[A brief overview of Neovim + Python|overview]]
-- [[Why you shouldn't use sudo|sudo-pip]]
-- [[Does the Python version matter?|python-versions]]
+- [[Overview of Neovim + Python]]
+- [[Why you shouldn't use sudo]]
+- [[Does the Python version matter?]]
+- [[UpdateRemotePlugins]]
 
 ## Setup and configuration
 
-Pick a topic that best describes your use of Python
+Pick a topic that best describes your use of Python.  In most cases, you only
+need to worry about setting up `Python 3`.  These pages covers `Python 2` and
+`Python 3` since they're mentioned in Neovim's documentation.
 
-- [[Simple Installation|simple]] - The system's version of Python is all you
+- [[Simple Installation]] - The system's version of Python is all you
   need.
-- [[Advanced: Using Virtual Environments|advanced-venv]] - You work on
-  non-trivial Python projects.
-- [[Advanced: Using pyenv|advanced-pyenv]] - You work on non-trivial Python
-  projects that require specific versions to guarantee project stability.
-  Alternatively, you are using an older OS and want to use newer versions of
-  Python.
+- [[Advanced: Using Virtual Environments]] - You work on non-trivial Python
+  projects.
+- [[Advanced: Using pyenv]] - You work on non-trivial Python projects that
+  require specific versions to guarantee project stability.  Alternatively, you
+  are using an older OS and want to use newer versions of Python.

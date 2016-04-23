@@ -1,5 +1,3 @@
-# Advanced: Using pyenv
-
 If your Python projects span many Python versions, you will most likely prefer
 using a virtual environment through pyenv.
 
