@@ -24,3 +24,13 @@ need to worry about setting up `Python 3`.  These pages covers `Python 2` and
 - [[Advanced: Using pyenv]] - You work on non-trivial Python projects that
   require specific versions to guarantee project stability.  Alternatively, you
   are using an older OS and want to use newer versions of Python.
+
+## Neovim Links
+
+* [Wiki][neovim-wiki]
+* [Python Client][python-client]
+* [Python Documentation][python-docs]
+
+[neovim-wiki]: https://github.com/neovim/neovim/wiki
+[python-client]: https://github.com/neovim/python-client
+[python-docs]: https://neovim.io/doc/user/nvim_python.html
